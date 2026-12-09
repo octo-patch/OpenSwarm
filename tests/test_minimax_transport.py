@@ -33,7 +33,7 @@ def isolated_environment(monkeypatch):
 )
 @pytest.mark.parametrize("provider", ["minimax", "anthropic"])
 @pytest.mark.parametrize(
-    "model_id", ["MiniMax-M3.1-Flash", "MiniMax-M3", "MiniMax-M2.7"]
+    "model_id", ["MiniMax-M3.1-Flash", "MiniMax-M4", "MiniMax-M3", "MiniMax-M2.7"]
 )
 @pytest.mark.parametrize("custom", [False, True])
 def test_default_model_serializes_at_http_boundary(
